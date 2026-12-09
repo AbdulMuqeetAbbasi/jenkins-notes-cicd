@@ -7,7 +7,7 @@
     "start": "node server.js",
     "lint": "eslint .",
     "build": "node scripts/build.js",
-    "test": "node --test \"test/*.test.js\""
+    "test": "node --test test/*.test.js"
   },
   "dependencies": {
     "express": "^4.19.2",
