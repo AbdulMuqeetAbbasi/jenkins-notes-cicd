@@ -9,7 +9,7 @@ pipeline {
         APP_NAME    = "notes-app"
         APP_PORT    = "3000"
         NODE_IMAGE  = "node:20-alpine"
-        EMAIL_TO    = "abdul.muqeet@example.com"   // TODO: replace with your email
+        EMAIL_TO    = "amuqeet227@gmail.com"
     }
 
     options { timestamps() }
