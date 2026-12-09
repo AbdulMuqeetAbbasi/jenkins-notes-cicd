@@ -23,7 +23,7 @@ def driver():
 def test_home_page_loads(driver):
     """Test 1: the page is served and shows the expected title and heading."""
     driver.get(APP_URL)
-    assert driver.title == "Student Notes"
+    assert driver.title == "Wrong Title"
     assert driver.find_element(By.ID, "heading").text == "Student Notes"
 
 
